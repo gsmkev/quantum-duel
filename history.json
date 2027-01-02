@@ -39,5 +39,6 @@
   {"round": 38, "data": "rings", "quantum": 0.9823, "classical": 0.9713, "winner": "quantum"},
   {"round": 39, "data": "spirals", "quantum": 0.9882, "classical": 0.9658, "winner": "quantum"},
   {"round": 40, "data": "checkers", "quantum": 0.8782, "classical": 0.8815, "winner": "tie"},
-  {"round": 41, "data": "moons", "quantum": 0.9573, "classical": 0.9432, "winner": "quantum"}
+  {"round": 41, "data": "moons", "quantum": 0.9573, "classical": 0.9432, "winner": "quantum"},
+  {"round": 42, "data": "rings", "quantum": 0.9535, "classical": 0.9583, "winner": "tie"}
 ]
